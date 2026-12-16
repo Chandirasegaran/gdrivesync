@@ -47,8 +47,6 @@ and quit gdrive from the tray, then open it again.
 
 ## Not done yet
 
-- **Never run against real Google Drive.** Tests use an in-memory Drive and a
-  local imitation of the API. Try it on a copy of unimportant files first.
 - One Google account, My Drive only (no shared drives).
 - No file-manager status icons, on-demand files or client-side encryption.
 - Uploads interrupted by a restart start again from the beginning.
