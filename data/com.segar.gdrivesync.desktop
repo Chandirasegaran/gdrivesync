@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=gdrive
+GenericName=Drive backup and sync
+Comment=Back up and sync folders with Google Drive
+Exec=gdrive
+Icon=com.segar.gdrivesync
+Terminal=false
+Categories=Network;FileTransfer;Utility;
+Keywords=backup;sync;cloud;drive;
+StartupNotify=true

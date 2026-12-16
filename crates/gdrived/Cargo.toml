@@ -1,0 +1,20 @@
+[package]
+name = "gdrived"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+gds-core.workspace = true
+gds-drive.workspace = true
+gds-engine.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+zbus.workspace = true
+notify = "9"
+async-trait.workspace = true
+serde.workspace = true

@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=com.segar.gdrivesync.Daemon
+Exec=/usr/bin/gdrived
+SystemdService=gdrived.service

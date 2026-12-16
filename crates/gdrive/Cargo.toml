@@ -1,0 +1,17 @@
+[package]
+name = "gdrive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+gds-core.workspace = true
+gds-ipc.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+serde_json.workspace = true
+gtk = { version = "0.11", package = "gtk4", features = ["v4_14"] }
+adw = { version = "0.9", package = "libadwaita", features = ["v1_5"] }
+ksni = "0.3"
+zbus.workspace = true

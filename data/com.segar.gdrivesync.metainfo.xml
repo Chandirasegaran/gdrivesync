@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.segar.gdrivesync</id>
+  <name>gdrive</name>
+  <developer id="com.segar"><name>Chandirasegaran</name></developer>
+  <summary>Back up and sync folders with Google Drive</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <description><p>Choose folders to back up or sync in real time, and what to leave out.</p></description>
+  <launchable type="desktop-id">com.segar.gdrivesync.desktop</launchable>
+</component>

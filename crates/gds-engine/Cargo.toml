@@ -1,0 +1,22 @@
+[package]
+name = "gds-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+gds-core.workspace = true
+gds-drive.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+rusqlite = { version = "0.44", features = ["bundled"] }
+futures-util = "0.3"
+trash = "5"
+
+[dev-dependencies]
+tempfile.workspace = true

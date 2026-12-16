@@ -1,0 +1,17 @@
+[package]
+name = "gds-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+toml.workspace = true
+uuid.workspace = true
+ignore = "0.4"
+md-5 = "0.11"
+
+[dev-dependencies]
+tempfile.workspace = true

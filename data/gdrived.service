@@ -1,0 +1,18 @@
+[Unit]
+Description=gdrive: Google Drive backup and sync
+After=graphical-session.target
+
+[Service]
+Type=dbus
+BusName=com.segar.gdrivesync.Daemon
+ExecStart=/usr/bin/gdrived
+Restart=on-failure
+RestartSec=10
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+
+[Install]
+WantedBy=default.target
