@@ -75,3 +75,7 @@ target/debug/gdrived --demo     # in-memory Drive, for trying the UI
 both under `dbus-run-session`.
 
 [PLAN.md](PLAN.md) is the original design; this README describes what was built.
+
+## License
+
+Licensed under either of [Apache 2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT), at your option.
